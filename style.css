@@ -1,0 +1,21 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: lightblue;
+}
+
+h1 {
+    color: darkblue;
+}
+
+input {
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background: green;
+    color: white;
+}
+4. Click Commit changes.
